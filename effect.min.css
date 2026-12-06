@@ -1,0 +1,1 @@
+.pin-scene{position:relative}.pin-scene>.page-section{position:sticky!important;top:var(--pin-top,var(--header-bottom,0))!important}.pin-scene+.page-section{position:relative;margin-top:-2px!important}
